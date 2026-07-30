@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", Times, serif;
+    background: rgb(236, 206, 151);
+}
+
+header {
+    background: rgb(0, 110, 255);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background:rgb(197, 156, 216) ;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: rgb(226, 212, 212);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgb(19, 18, 18);
+}
+
+h2 {
+    color: rgb(12, 12, 12);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+footer {
+    background: #8cabc9;
+    color: rgb(12, 11, 11);
+    text-align: center;
+    padding: 15px;
+}
